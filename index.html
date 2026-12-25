@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoodPick - Ruh Haline Göre Öneri</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="kapsayici">
+        <header>
+            <h1>MoodPick</h1>
+            <p>Şu anki ruh halini seç, sana özel film, müzik, kitap ve motto önerelim.</p>
+        </header>
+
+        <section class="secim-alani">
+            <div class="ruh-halleri" id="ruhHalleri">
+                <button class="ruh-butonu" data-ruh="mutlu">Mutlu / Neşeli</button>
+                <button class="ruh-butonu" data-ruh="uzgun">Üzgün</button>
+                <button class="ruh-butonu" data-ruh="stresli">Stresli</button>
+                <button class="ruh-butonu" data-ruh="yorgun">Yorgun</button>
+                <button class="ruh-butonu" data-ruh="ofkeli">Öfkeli</button>
+                <button class="ruh-butonu" data-ruh="karisik">Karışık</button>
+                <button class="ruh-butonu" data-ruh="sakin">Sakin</button>
+                <button class="ruh-butonu" data-ruh="tukenmis">Tükenmiş / Bıkmış</button>
+                <button class="ruh-butonu" data-ruh="motivasyonsuz">Motivasyonsuz</button>
+                <button class="ruh-butonu" data-ruh="endiseli">Endişeli / Kaygılı</button>
+            </div>
+
+            <button class="oner-butonu" id="onerButonu">Öner</button>
+            <p class="uyari" id="uyariMesaji"></p>
+        </section>
+
+        <section class="sonuclar" id="sonuclar" style="display: none;">
+            <!-- DİKKAT ÇEKİCİ MOTTO ALANI (EN ÜSTTE) -->
+            <div class="motto-kutusu">
+                <span class="motto-etiket">✨ Günün Mottosu</span>
+                <p id="mottoMetni">-</p>
+            </div>
+
+            <div class="kartlar">
+                <!-- Film Kartı -->
+                <div class="kart">
+                    <div class="kart-ust">
+                        <h3>🎬 Film</h3>
+                        <div class="gorsel-alani">
+                            <img id="filmResim" src="" alt="Film Afişi">
+                        </div>
+                        <h4 id="filmAdi">-</h4>
+                        <span class="bilgi-rozeti" id="filmSure">⏱ -</span>
+                        <p id="filmAciklama">-</p>
+                    </div>
+                    <button class="degistir-butonu" onclick="kategoriDegistir('film')">Değiştir</button>
+                </div>
+
+                <!-- Müzik Kartı (Gömülü YouTube Oynatıcı) -->
+                <div class="kart">
+                    <div class="kart-ust">
+                        <h3>🎵 Müzik</h3>
+                        <div class="video-alani">
+                            <iframe id="muzikPlayer" src="" title="YouTube Oynatıcı" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                        </div>
+                        <h4 id="muzikAdi">-</h4>
+                        <span class="bilgi-rozeti" id="muzikSanatci">🎤 -</span>
+                        <p id="muzikAciklama">-</p>
+                    </div>
+                    <button class="degistir-butonu" onclick="kategoriDegistir('muzik')">Değiştir</button>
+                </div>
+
+                <!-- Kitap Kartı -->
+                <div class="kart">
+                    <div class="kart-ust">
+                        <h3>📚 Kitap</h3>
+                        <div class="gorsel-alani kitap-gorsel">
+                            <img id="kitapResim" src="" alt="Kitap Kapağı">
+                        </div>
+                        <h4 id="kitapAdi">-</h4>
+                        <span class="bilgi-rozeti" id="kitapSayfa">📄 -</span>
+                        <p id="kitapAciklama">-</p>
+                    </div>
+                    <button class="degistir-butonu" onclick="kategoriDegistir('kitap')">Değiştir</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
