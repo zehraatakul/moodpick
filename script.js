@@ -109,7 +109,7 @@ const veriler = {
         ],
         muzik: [
             { ad: "Lose Yourself", sanatci: "Eminem", youtubeId: "xFYQQPAOz7Y", aciklama: "İçindeki öfkeyi odağa ve kararlılığa çevirecek güçlü bir parça." },
-            { ad: "Still D.R.E.", sanatci: "Dr. Dre", youtubeId: "mY--4-vzY6E", aciklama: "Sert ritmiyle biriken gerilimi boşaltmanı sağlayacak efsanevi bir klasik." },
+            { ad: "Suspus", sanatci: "Ceza", youtubeId: "mY--4-vzY6E", aciklama: "Sert ritmiyle biriken gerilimi boşaltmanı sağlayacak efsanevi bir klasik." },
             { ad: "Oyunbozan", sanatci: "Mor ve Ötesi", youtubeId: "uQziTZhkmDI", aciklama: "Öfkeni dışarı atıp biraz olsun ferahlamana yardımcı olacak rock parçası." },
             { ad: "Dum Taka Dum", sanatci: "Sansar Salvo", youtubeId: "T_VB_HjibHA", aciklama: "Yüksek enerjisi ve ritmiyle kafanı dağıtacak tempolu bir şarkı." }
         ],
